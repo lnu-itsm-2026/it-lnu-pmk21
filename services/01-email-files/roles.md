@@ -30,6 +30,6 @@
 |---|---|---|
 | _(приклад)_ @ivan-petriv | Іван Петрів | Incident Manager |
 | @densrmv | Денис Сримов | Service Owner | Communications | 
-| @Crr3d | Мирославський Артем | Risk & Knowledge |
+| @Crr3d | Милославський Артем | Risk & Knowledge |
 | | Березовський Роман | Change Manager |
-| | Паращич Максим | Incident Manager |
+|2007pmaksym-prog | Паращич Максим | Incident Manager |
