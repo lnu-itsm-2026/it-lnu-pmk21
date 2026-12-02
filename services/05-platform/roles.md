@@ -13,7 +13,7 @@
 | 3 |sofiahai0 |Heelll |sofiahai0 | Heelll| sofiahai0 |
 | 4 | Heelll |sofiahai0 | Heelll | Heelll |sofiahai0 |
 | 5 |sofiahai0 |sofiahai0 | Heelll|sofiahai0 |Heelll |
-| 6 | Heelll|Heelll | sofiahai0|sofiahai0 |Heelll |
+| 6 | Heelll|Heelll | sofiahai0|UBNAvHB8tCfSGEq7a2wW |23marik |
 | 7 | | | | | |
 | 8 | | | | | |
 
@@ -23,3 +23,6 @@
 |---|---|
 | sofiahai0 | Гайванович Софія|
 | Heelll | Калашнікова Юлія |
+| UBNAvHB8tCfSGEq7a2wW | Бучко Андрій |
+| 23marik | Яремович Марко |
+
