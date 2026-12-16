@@ -19,8 +19,8 @@
 | 4 | | | | | |
 | 5 | | | | | |
 | 6 | | | | | |
-| 7 |@densrmv |2007pmaksym-prog | | | |
-| 8 | | | | | |
+| 7 |@densrmv |@2007pmaksym-prog |@Crr3d | | |
+| 8 |@2007pmaksym-prog |@Crr3d |@densrmv | | |
 
 ## Склад команди
 
