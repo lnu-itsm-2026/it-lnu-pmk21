@@ -18,7 +18,7 @@
 | 3 | @mkzxsm |@andriileno17 | | |@mkzxsm |
 | 4 |@andriileno17 |@shanfelshal | |@mkzxsm |@shanfelshal |
 | 5 |@shanfelshal |@mkzxsm |@mkzxsm |@andriileno17 |@andriileno17 |
-| 6 | | | | | |
+| 6 | |@k3nttttt | | | |
 | 7 | | | | | |
 | 8 | | | | | |
 
@@ -31,3 +31,4 @@
 | @mkzxsm | Максим Мартинишин | Change Manager |
 | @andriileno17 | Андрій Леньо | Risk & Knowledge |
 | @shanfelshal | Клевець Олександра | Service Owner |
+| @k3nttttt | Коновалов Кірілл | Incident Manager |
